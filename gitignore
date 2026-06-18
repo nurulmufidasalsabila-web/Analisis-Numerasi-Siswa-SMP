@@ -1,0 +1,28 @@
+# Dataset mentah (ukuran besar, simpan terpisah / link di README)
+*.csv
+data/raw/
+
+# Video (ukuran besar, upload ke YouTube/Drive, cantumkan link di README)
+*.mp4
+*.mov
+*.avi
+
+# Jupyter checkpoint
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment
+.env
+venv/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Google Colab
+.config/
+drive/
